@@ -71,6 +71,17 @@ VASP:
         title: VASP
         logo: https://www.vasp.at/wiki/images/vasp_logo_alpha.png
 
+ONETEP:
+    categories:
+        - ab-initio_engines
+    metadata:
+        description: |
+            ONETEP (Order-N Electronic Total Energy Package) is a linear-scaling code for quantum-mechanical calculations based on density-functional theory. It uses a basis of non-orthogonal generalized Wannier functions (NGWFs) and reaches plane-wave accuracy for systems containing thousands of atoms. ONETEP can write the files required by Wannier90, including overlap matrices, projections, eigenvalues and the periodic parts of the Bloch states, for the construction of maximally localized Wannier functions.
+        title: ONETEP
+        homepage_url: https://onetep.org/
+        documentation_url: https://docs.onetep.org
+        logo: https://onetep.org/wp-content/themes/onetep/src/img/onetep-logo.svg
+
 pythtb:
     categories:
         - tb
